@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analizador de Bicicletas Avanzado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Analizador y Comparador de Bicicletas</h1>
+        <p>Ingresa los detalles de tu bicicleta y tu actividad para un análisis y comparación detallados.</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Detalles de la Bicicleta</h2>
+            <form id="bike-form">
+                <label for="bike-type">Tipo de Bicicleta:</label>
+                <select id="bike-type" name="bike-type" required>
+                    <option value="">Selecciona un tipo</option>
+                    <option value="ruta">Ruta</option>
+                    <option value="mtb">MTB</option>
+                    <option value="gravel">Gravel</option>
+                </select>
+
+                <label for="weight">Peso (kg):</label>
+                <input type="number" id="weight" name="weight" step="0.1" required>
+
+                <label for="material">Material del cuadro:</label>
+                <select id="material" name="material" required>
+                    <option value="aluminio">Aluminio</option>
+                    <option value="carbono">Carbono</option>
+                    <option value="acero">Acero</option>
+                </select>
+
+                <label for="gears">Número de velocidades:</label>
+                <input type="number" id="gears" name="gears" min="1" required>
+
+                <h2>Detalles de la Actividad</h2>
+                <label for="distance">Distancia (km):</label>
+                <input type="number" id="distance" name="distance" step="0.1" required>
+
+                <label for="elevation">Desnivel (metros):</label>
+                <input type="number" id="elevation" name="elevation" required>
+
+                <label for="time">Tiempo (minutos):</label>
+                <input type="number" id="time" name="time" required>
+
+                <button type="submit">Analizar y Comparar</button>
+            </form>
+        </section>
+
+        <section class="results-section" style="display:none;">
+            <h2>Resultados del Análisis</h2>
+            <div id="analysis-result"></div>
+            <div id="comparison-result"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
